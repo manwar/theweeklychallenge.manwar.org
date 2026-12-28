@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Weekly Challenge app for Android</title>
+  <meta name="description" content="Weekly Perl and Raku coding challenges, leaderboards and community on Android.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="canonical" href="https://theweeklychallenge.manwar.org/">
+  <meta property="og:title" content="The Weekly Challenge app for Android">
+  <meta property="og:description" content="Weekly Perl and Raku coding challenges, leaderboards and community on Android.">
+  <meta property="og:url" content="https://theweeklychallenge.manwar.org/">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="favicon.png" width="32" height="32" alt="">The Weekly Challenge</a>
+  <nav><a href="#features">Features</a><a href="#tasks">Tasks</a><a href="#community">Community</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eyebrow">Perl, Raku and more</p>
+    <h1>You <em class="c1">don't</em> have to be <em class="c2">an</em> <em class="c3">expert</em></h1>
+    <p class="lead">The Weekly Challenge app brings the coding community to your Android phone or tablet, for seasoned developers and for anyone learning a language through practice.</p>
+    <a class="badge" href="https://play.google.com/store/apps/details?id=org.theweeklychallenge.app">Get it on Google Play</a>
+    <p class="note">Formerly known as the Perl Weekly Challenge.</p>
+  </div>
+  <div class="phone"><img src="images/phone-home.webp" width="540" height="1212" alt="Home screen showing week 364 and its two tasks"></div>
+</div>
+<section class="block" id="features"><div class="wrap">
+  <h2>The challenge in your pocket</h2>
+  <div class="grid"><div class="card"><h3>📅 New tasks each Monday</h3><p>Read the weekly Perl and Raku tasks, with their examples.</p></div><div class="card"><h3>🌍 100+ guest languages</h3><p>Browse tasks and solutions in many other languages.</p></div><div class="card"><h3>📈 Charts</h3><p>Leaderboards, languages and contributions by year.</p></div><div class="card"><h3>🏆 Champions</h3><p>See the monthly winners, guests and regulars.</p></div><div class="card"><h3>🐪 Reviews</h3><p>Perl reviews by Colin Crain and Raku reviews by Andrew Shitov.</p></div><div class="card"><h3>📝 Blogs and videos</h3><p>Community blog posts, recaps and YouTube walkthroughs.</p></div></div>
+</div></section>
+<section class="block" id="tasks"><div class="wrap split">
+  <div class="phone"><img src="images/phone-challenge.webp" width="540" height="1212" loading="lazy" alt="Challenge screen with a task description and examples"></div>
+  <div>
+    <h2>Take the challenge</h2>
+    <p class="lead">Open a task to read the rules and examples, and step back through earlier weeks.</p>
+  </div>
+</div></section>
+<section class="block"><div class="wrap split flip">
+  <div>
+    <h2>Follow the leaderboard</h2>
+    <p class="lead">Check who is leading, and explore languages and contributions.</p>
+  </div>
+  <div class="phone"><img src="images/phone-charts.webp" width="540" height="1212" loading="lazy" alt="Charts screen listing the team leaders"></div>
+</div></section>
+<section class="block" id="community"><div class="wrap split">
+  <div class="phone"><img src="images/phone-community.webp" width="540" height="1212" loading="lazy" alt="Community screen with champions, guest contributions, guests and regulars"></div>
+  <div>
+    <h2>Meet the community</h2>
+    <p class="lead">Get to know the people behind the solutions.</p>
+  </div>
+</div></section>
+<section class="block"><div class="wrap split flip">
+  <div>
+    <h2>Join in</h2>
+    <p class="lead">Find out how to contribute, read what others wrote, or support the challenge as a sponsor.</p>
+  </div>
+  <div class="phone"><img src="images/phone-more.webp" width="540" height="1212" loading="lazy" alt="More screen linking to blogs, reviews, videos and how to contribute"></div>
+</div></section>
+<section class="block" id="tablet"><div class="wrap">
+  <h2>On tablets too</h2>
+  <p class="lead">More room for tasks and charts on a larger screen.</p>
+  <div class="tablets">
+    <div class="tablet"><img src="images/tablet-home.webp" width="1280" height="800" loading="lazy" alt="Home screen on a tablet"></div>
+    <div class="tablet"><img src="images/tablet-charts.webp" width="1280" height="800" loading="lazy" alt="Charts screen on a tablet"></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">The Weekly Challenge for Android · Made by Mohammad Sajid Anwar, <a href="https://manwar.org">manwar.org</a> · <a href="https://theweeklychallenge.org">theweeklychallenge.org</a> · <a href="privacy.html">Privacy policy</a></div></footer>
+<a class="to-top" href="#top" aria-label="Back to top" title="Back to top">↑</a>
+<script>
+  (function () {
+    var b = document.querySelector('.to-top');
+    function update() { b.classList.toggle('hidden', window.scrollY < 300); }
+    window.addEventListener('scroll', update, { passive: true });
+    update();
+  })();
+</script>
+</body>
+</html>
